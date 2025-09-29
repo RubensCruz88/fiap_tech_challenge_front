@@ -1,0 +1,84 @@
+{
+	"posts": [
+		{
+			"id": "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d",
+			"createdAt": "2025-08-17T09:10:05.681Z",
+			"updatedAt": "2025-08-17T09:10:05.681Z",
+			"autor": "Alice Demo",
+			"titulo": "Primeiro post com conteúdo",
+			"conteudo": "Este é um exemplo de conteúdo simples para o primeiro post de teste."
+		},
+		{
+			"id": "2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e",
+			"createdAt": "2025-08-17T10:20:10.681Z",
+			"updatedAt": "2025-08-17T10:20:10.681Z",
+			"autor": "João Silva",
+			"titulo": "Como iniciar com TypeScript",
+			"conteudo": "Neste post explicamos como começar a usar TypeScript em um projeto existente."
+		},
+		{
+			"id": "3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f",
+			"createdAt": "2025-08-17T11:30:15.681Z",
+			"updatedAt": "2025-08-17T11:30:15.681Z",
+			"autor": "Maria Souza",
+			"titulo": "Guia rápido de Tailwind 4.0",
+			"conteudo": "Um resumo prático das principais novidades da versão 4.0 do Tailwind CSS."
+		},
+		{
+			"id": "4d5e6f7a-8b9c-0d1e-2f3a-4b5c6d7e8f9g",
+			"createdAt": "2025-08-17T12:40:20.681Z",
+			"updatedAt": "2025-08-17T12:40:20.681Z",
+			"autor": "Alice Demo",
+			"titulo": "Otimização de APIs REST",
+			"conteudo": "Neste artigo mostramos como otimizar APIs REST para melhor performance e escalabilidade."
+		},
+		{
+			"id": "5e6f7a8b-9c0d-1e2f-3a4b-5c6d7e8f9g0h",
+			"createdAt": "2025-08-17T13:50:25.681Z",
+			"updatedAt": "2025-08-17T13:50:25.681Z",
+			"autor": "Fernanda Costa",
+			"titulo": "Introdução ao Next.js",
+			"conteudo": "Um guia para iniciantes explorando os conceitos básicos do Next.js 15."
+		},
+		{
+			"id": "6f7a8b9c-0d1e-2f3a-4b5c-6d7e8f9g0h1i",
+			"createdAt": "2025-08-17T14:00:30.681Z",
+			"updatedAt": "2025-08-17T14:00:30.681Z",
+			"autor": "Lucas Andrade",
+			"titulo": "Autenticação com JWT",
+			"conteudo": "Saiba como implementar autenticação JWT em aplicações Angular modernas."
+		},
+		{
+			"id": "7a8b9c0d-1e2f-3a4b-5c6d-7e8f9g0h1i2j",
+			"createdAt": "2025-08-17T14:15:35.681Z",
+			"updatedAt": "2025-08-17T14:15:35.681Z",
+			"autor": "Carla Mendes",
+			"titulo": "Melhores práticas de Git",
+			"conteudo": "Dicas e estratégias para manter um histórico de commits limpo e organizado."
+		},
+		{
+			"id": "8b9c0d1e-2f3a-4b5c-6d7e-8f9g0h1i2j3k",
+			"createdAt": "2025-08-17T14:30:40.681Z",
+			"updatedAt": "2025-08-17T14:30:40.681Z",
+			"autor": "Rafael Gomes",
+			"titulo": "Consultas otimizadas no PostgreSQL",
+			"conteudo": "Aprenda técnicas de indexação e otimização de queries para bancos PostgreSQL."
+		},
+		{
+			"id": "9c0d1e2f-3a4b-5c6d-7e8f-9g0h1i2j3k4l",
+			"createdAt": "2025-08-17T14:45:45.681Z",
+			"updatedAt": "2025-08-17T14:45:45.681Z",
+			"autor": "Juliana Farias",
+			"titulo": "Microsserviços com Node.js",
+			"conteudo": "Uma introdução prática para criar microsserviços escaláveis usando Node.js."
+		},
+		{
+			"id": "0d1e2f3a-4b5c-6d7e-8f9g-0h1i2j3k4l5m",
+			"createdAt": "2025-08-17T15:55:05.681Z",
+			"updatedAt": "2025-08-17T15:55:05.681Z",
+			"autor": "Bruno Henrique",
+			"titulo": "Automação com GitHub Actions",
+			"conteudo": "Passo a passo para criar pipelines de integração e deploy automáticos."
+		}
+	]
+}

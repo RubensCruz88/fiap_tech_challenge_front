@@ -1,0 +1,36 @@
+.container {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.titleGroup {
+	display: flex;
+	gap: 0.5rem;
+	flex-direction: column;
+}
+
+.titleGroup > input {
+	flex-grow: 1;
+	border-radius: 6px;
+	line-height: 1.5rem;
+}
+
+.contentGroup {
+	display: flex;
+	gap: 0.5rem;
+	flex-direction: column;
+}
+
+.contentGroup > textarea {
+	flex-grow: 1;
+	border-radius: 6px;
+	line-height: 1.5rem;
+}
+
+.submit {
+	background-color: rgb(72, 123, 224);
+	border-radius: 6px;
+	padding: 1rem;
+	cursor: pointer;
+}

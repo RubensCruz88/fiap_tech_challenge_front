@@ -1,0 +1,25 @@
+.card {
+	width: 100%;
+	border-radius: 8px;
+	background: #F9FAFB;
+}
+
+.header {
+	color: #1F2937;
+	border-radius: 8px 8px 0px 0px;
+	background: #E5E7EB;
+	padding: 24px;
+}
+
+.content {
+	color: #6B7280;
+	padding: 16px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.link {
+	text-decoration: none;
+	cursor: pointer;
+}
